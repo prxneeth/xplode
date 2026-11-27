@@ -17,7 +17,7 @@ const WhatsAppIcon = ({ className = "" }: { className?: string }) => (
     />
   </svg>
 );
-
+//
 /**
  * Sticky WhatsApp button (all sizes) and the mobile bottom bar:
  * Call · WhatsApp · Get a Quote. Call and WhatsApp appear once the numbers
